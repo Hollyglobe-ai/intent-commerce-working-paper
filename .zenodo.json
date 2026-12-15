@@ -4,7 +4,7 @@
   "publication_type": "workingpaper",
   "description": "Working paper proposing intent commerce (people ask AI) as a third mode after shelf-based e-commerce (people find products) and interest-based e-commerce (products find people), with exploratory evidence from ChatGPT, Gemini, DeepSeek, Qwen and Doubao in Europe, the US and China. Includes the paper in English and Chinese, the codebook, sample data and metric scripts. Not peer reviewed; all data are small-sample pilots.",
   "creators": [
-    {"name": "Li, Jack", "affiliation": "HollyGlobe AI"}
+    {"name": "Li, Jack", "affiliation": "HollyGlobe AI", "orcid": "0009-0002-2684-9195"}
   ],
   "keywords": ["intent commerce", "conversational commerce", "generative AI", "LLM advertising", "generative engine optimization", "AI memory"],
   "license": "cc-by-4.0",
