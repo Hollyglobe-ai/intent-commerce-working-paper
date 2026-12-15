@@ -1,0 +1,21 @@
+{
+  "title": "People Ask AI: Intent Commerce and How Conversational AI Turns Questions into Purchases (Working Paper v2)",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "<p>Working paper proposing <em>intent commerce</em> (\"people ask AI\") as a third mode after shelf-based e-commerce (\"people find products\") and interest-based e-commerce (\"products find people\"), with exploratory evidence from ChatGPT, Gemini, DeepSeek, Qwen and Doubao in Europe, the US and China. The archive contains the paper in English and Chinese, the codebook, coded answer data and metric scripts. Not peer reviewed; all data are small-sample pilots.</p><p>从人找货、货找人到人找 AI：意图电商的理论框架与跨平台初步证据（工作论文 V2，中英文）。</p>",
+  "creators": [
+    {"name": "Li, Jack", "affiliation": "HollyGlobe AI"}
+  ],
+  "keywords": ["intent commerce", "conversational commerce", "generative AI", "LLM advertising", "generative engine optimization", "AI memory", "意图电商", "人找AI"],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "2.0"
+}
+
+复制
+
+AI搜索
+
+AI总结
+
+AI翻译
