@@ -11,6 +11,7 @@ authors:
     given-names: Jack
     affiliation: "HollyGlobe AI"
     email: jack@hollyglobe.com
+    orcid: "https://orcid.org/0009-0002-2684-9195"
 keywords:
   - intent commerce
   - conversational commerce
@@ -24,10 +25,11 @@ url: "https://www.hollyglobe.com"
 preferred-citation:
   type: report
   title: "People Ask AI: Intent Commerce and How Conversational AI Turns Questions into Purchases"
-  authors:
+    authors:
     - family-names: Li
       given-names: Jack
       affiliation: "HollyGlobe AI"
+      orcid: "https://orcid.org/0009-0002-2684-9195"
   institution:
     name: "HollyGlobe AI"
   year: 2026
