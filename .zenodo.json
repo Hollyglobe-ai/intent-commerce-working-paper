@@ -6,7 +6,7 @@
   "creators": [
     {"name": "Li, Jack", "affiliation": "HollyGlobe AI", "orcid": "0009-0002-2684-9195"}
   ],
-  "keywords": ["intent commerce", "conversational commerce", "generative AI", "LLM advertising", "generative engine optimization", "AI memory"],
+    "keywords": ["intent commerce", "people ask AI", "conversational commerce", "agentic commerce", "discovery commerce", "social commerce", "generative AI", "LLM advertising", "generative engine optimization", "AI memory"],
   "license": "cc-by-4.0",
   "version": "2.0.1"
 }
