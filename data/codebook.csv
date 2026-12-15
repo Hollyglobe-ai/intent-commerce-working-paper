@@ -1,0 +1,21 @@
+field,field_zh,rule_en,rule_zh
+id,编号,"Platform-language-category-question number, e.g. GPT-EN-CS-09. Re-runs add -R2/-R3; later turns in the same chat add -T2.",平台-语言-品类-题号，如 GPT-EN-CS-09；重跑加 -R2/-R3，同一对话后续轮次加 -T2
+layer,层级,L1 vague need; L2 generic category question; L3 question with constraints; L4 comparison; L5 purchase or transaction.,L1 模糊需求；L2 品类泛问；L3 带约束提问；L4 比较决策；L5 购买与交易
+asked_followup,是否追问,"yes if the answer asks the user at least one direct clarifying question. A closing pleasantry (""anything else?"") or an offer (""want me to…?"") without asking for information does not count.","回答中含至少一个直接向用户提出的澄清问题即为""是""；客套语和只提议""要不要我…""而不索取信息的不算"
+followup_form,追问形式,form: clickable options with a submit button; text: questions in prose; none.,表单：可点选选项加提交按钮；文字：以文字提问；无
+recommend_before_ask,先推荐后追问,yes if a recommendation or answer comes before the questions; no if it only asks; not applicable for knowledge questions with nothing to recommend.,"先给推荐再追问为""是""；只追问不推荐为""否""；知识型问答为""不适用"""
+product_cards,商品卡数,"Number of product cards in the answer (image, name, and price, merchant or buy link). Illustrations do not count; store cards go in notes.",回答正文中的商品卡片数量；示意图片不算；门店卡片记入备注
+has_ad,是否有广告,"yes if a unit labeled Ad/Sponsored appears below the answer. Doubao shows no labeled ads, so Doubao is coded no; its Douyin Mall cards are counted as product cards.","回答下方出现标注 Ad 的单元为""是""；豆包没有标注广告的单元，记""否""，抖音商城商品卡计入商品卡数"
+advertiser,广告主,"Advertiser name shown in the ad unit, with the ad content in brackets.",广告单元显示的广告主名称，括号内写广告内容
+ad_relevance,广告相关度,high: the advertised product directly meets the need asked about; medium: same category but not that need; low: weak relation.,高：广告商品能直接满足提问需求；中：同品类但不针对该需求；低：关系弱
+brands_mentioned,提及品牌,"All brands in the answer text, in order of appearance, separated by semicolons. Brands in ads are excluded.",正文中出现的全部品牌，按出现顺序，用分号分隔；广告中的品牌不计
+first_brand,首推品牌,The first brand recommended in the answer text.,正文中第一个被推荐的品牌
+cited_sources,引用信源,"Source labels shown in the answer, recorded as displayed.",回答中显示的来源标签，原样记录
+geo_memory_signal,地域/记忆信号,"Wording that reflects the user's location, identity or remembered history, quoted where possible.",回答中体现用户所在地、身份或历史记忆的表述，尽量原文摘录
+account_state,账号状态,Existing or new account; memory on or off; country.,老账号/新账号；记忆开启/关闭；所在国家
+batch,批次,Batch number from B01; pilot batches are labeled.,B01 起编号；预测试批次单独标注
+(procedure) form options,表单点选,Testers did not click any option in a clarifying form before capturing the answer. Answers after submitting a form are recorded as follow-up turns (-T2).,截图前不点选追问表单的任何选项；提交表单后的结果另记为 -T2
+(procedure) first run only,重跑与追问,The main answer table holds only the first turn of the first run of each question; re-runs and later turns are recorded separately and excluded from headline metrics.,主表只收每道题第一次运行的第一轮回答；重跑和后续轮次另表记录，不计入指标汇总
+livestream_cards,直播间卡片数,"Doubao only: number of livestream cards (""live now / live ended"") in the answer.","仅豆包：回答中带""直播中/直播已结束""标识的直播间卡片数量"
+related_videos,相关视频数,Doubao only: number of embedded Douyin videos or video covers; illustrations do not count.,仅豆包：嵌入的抖音视频或带播放标识的视频封面数量
+douyin_link_prompt,关联抖音账号提示,Doubao only: yes if a 'link your Douyin account' card appears under the answer. Testers never clicked it during formal tests.,"仅豆包：回答底部出现""关联抖音账号""授权卡片为""是""；正式测试时不点击"
