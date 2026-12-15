@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this working paper, its data or code, please cite it as below."
 type: dataset
 title: "People Ask AI: Intent Commerce and How Conversational AI Turns Questions into Purchases"
-version: "2.0"
+version: "2.0.1"
 date-released: "2026-12-15"
 doi: "10.5281/zenodo.25234099"
 abstract: "Working paper proposing intent commerce ('people ask AI') as a third mode after shelf-based and interest-based e-commerce, with exploratory evidence from ChatGPT, Gemini, DeepSeek, Qwen and Doubao. Includes the paper (English and Chinese), codebook, coded answer data and metric scripts."
@@ -14,29 +14,29 @@ authors:
     orcid: "https://orcid.org/0009-0002-2684-9195"
 keywords:
   - intent commerce
+  - people ask AI
   - conversational commerce
+  - agentic commerce
+  - discovery commerce
+  - social commerce
   - generative AI
   - LLM advertising
   - generative engine optimization
   - AI memory
-  - People ask AI
-  - agentic commerce
-  - discovery commerce
-  - social commerce
-
 license: CC-BY-4.0
 repository-code: "https://github.com/Hollyglobe-ai/intent-commerce-working-paper"
 url: "https://www.hollyglobe.com"
 preferred-citation:
   type: report
   title: "People Ask AI: Intent Commerce and How Conversational AI Turns Questions into Purchases"
-    authors:
+  authors:
     - family-names: Li
       given-names: Jack
       affiliation: "HollyGlobe AI"
       orcid: "https://orcid.org/0009-0002-2684-9195"
   institution:
     name: "HollyGlobe AI"
+  doi: "10.5281/zenodo.25234099"
   year: 2026
   month: 12
   notes: "Working Paper v2. Not peer reviewed."
