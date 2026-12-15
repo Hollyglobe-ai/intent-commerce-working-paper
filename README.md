@@ -7,7 +7,7 @@ Working paper v2 · December 2026 · Not peer reviewed. Comments welcome.
 
 Jack Li (李佐生), HollyGlobe AI
 
-<!-- DOI-BADGE: after the first Zenodo release, replace this line with the DOI badge Zenodo gives you. -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25234099.svg)](https://doi.org/10.5281/zenodo.25234099)
 
 > **Search → Scroll → Ask.** People find products. Products find people. People ask AI.
 > **人找货 → 货找人 → 人找 AI。**
