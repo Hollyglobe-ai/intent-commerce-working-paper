@@ -4,6 +4,7 @@ type: dataset
 title: "People Ask AI: Intent Commerce and How Conversational AI Turns Questions into Purchases"
 version: "2.0"
 date-released: "2026-12-15"
+doi: "10.5281/zenodo.25234099"
 abstract: "Working paper proposing intent commerce ('people ask AI') as a third mode after shelf-based and interest-based e-commerce, with exploratory evidence from ChatGPT, Gemini, DeepSeek, Qwen and Doubao. Includes the paper (English and Chinese), codebook, coded answer data and metric scripts."
 authors:
   - family-names: Li
