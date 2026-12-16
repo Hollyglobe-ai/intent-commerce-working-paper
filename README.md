@@ -22,9 +22,7 @@ Jack Li (李佐生), HollyGlobe AI
 
 | Version | File | Also on |
 |---|---|---|
-
-| English | [paper/Intent_Commerce_Working_Paper_v2_EN.pdf](paper/Intent_Commerce_Working_Paper_v2_EN.pdf) | SSRN: *https://papers.ssrn.com/abstract=7828782* |
-
+| English | [paper/Intent_Commerce_Working_Paper_v2_EN.pdf](paper/Intent_Commerce_Working_Paper_v2_EN.pdf) | SSRN: https://papers.ssrn.com/abstract=7828782 |
 | Chinese | [paper/Intent_Commerce_Working_Paper_v2_ZH.pdf](paper/Intent_Commerce_Working_Paper_v2_ZH.pdf) | Chinese preprint: *link to be added* |
 
 The English version is the version of record. The Chinese version is a parallel edition written for Chinese readers, not a line-by-line translation.
