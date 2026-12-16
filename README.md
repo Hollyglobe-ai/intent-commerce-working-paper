@@ -76,7 +76,7 @@ Paper and data: [CC BY 4.0](LICENSE). Code: [MIT](LICENSE-CODE).
 ### Contact
 
 Jack Li · jack@hollyglobe.com · [www.hollyglobe.com](https://www.hollyglobe.com)
-Corrections and replications are welcome: open an issue on this repository.
+ Corrections and replications are welcome: open an issue on this repository.
 
 ---
 
@@ -84,11 +84,10 @@ Corrections and replications are welcome: open an issue on this repository.
 
 ### 阅读论文
 
+
 | 版本 | 文件 | 其他平台 |
 |---|---|---|
-
-| 英文 | [paper/Intent_Commerce_Working_Paper_v2_EN.pdf](paper/Intent_Commerce_Working_Paper_v2_EN.pdf) | SSRN：https://papers.ssrn.com/abstract=7828782|
-
+| 英文 | [paper/Intent_Commerce_Working_Paper_v2_EN.pdf](paper/Intent_Commerce_Working_Paper_v2_EN.pdf) | SSRN：https://papers.ssrn.com/abstract=7828782 |
 | 中文 | [paper/Intent_Commerce_Working_Paper_v2_ZH.pdf](paper/Intent_Commerce_Working_Paper_v2_ZH.pdf) | 中文预印本：*待补链接* |
 
 以英文版为准。中文版是面向中文读者单独写作的平行版本，不是逐句翻译。
